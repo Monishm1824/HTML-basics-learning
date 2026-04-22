@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>employee register form</title>
+</head>
+<body>
+
+    <h2> Signup Form for Employee</h2>
+
+    <form action="">
+
+        <fieldset>
+
+            <legend> <b>Employee information</b></legend>
+            <br>
+            <label for="ename"> Employee Name</label>
+            <input type="text" placeholder="Enter your name" id="ename" name="ename" required>
+            <br>
+            <br>
+            <label for="phoNo"> Phone Number </label>
+            <input type="text" placeholder="Enter your phone number" id="phoNo" name="phoNo" maxlength="10">
+            <br>
+            <br>
+            <label for="epass"> Employee password</label>
+            <input type="password" placeholder="enter the password" id="epass" name="epass" minlength="5">
+            <br>
+            <br>
+            <label for="Age">Employee Age</label>
+            <input type="number" name="Age" id="Age" placeholder="enter your age" required>
+            <br>
+            <br>
+            <label for="email"> Employee email</label>
+            <input type="email" name="email" id="email" placeholder="enter your email" required>
+            <br>
+            <br>
+            <label for=""> <b>Subjects :</b></label> 
+            <br>
+            <label for="sub1"> Html</label>
+            <input type="checkbox" name="sub1" id="sub1" value="html">
+
+            <label for="sub2"> CSS</label>
+            <input type="checkbox" name="sub2" id="sub2" value="CSS">
+
+            <label for="sub3"> Javascript</label>
+            <input type="checkbox" name="sub3" id="sub3" value="Javascript">
+            <br>
+            <br>
+            <label for=""> <b> Select Gender :</b></label>
+            <br>
+            <label for="male"> Male</label>
+            <input type="radio" name="gender1" id="male" value="male">
+
+            <label for="female"> Female</label>
+            <input type="radio" name="gender2" id="female" value="female">
+
+            <label for="others"> others</label>
+            <input type="radio" name="Gender" id="others" value="others">
+            <br>
+            <br>
+            <label for="address"> <b>Enter your address :</b></label>
+            <br>
+            <textarea name="address" id="address" placeholder="Enter your address" rows="10" cols="50"> </textarea>
+            <br>
+            <br>
+            <label for="dob"> <b>Enter your dob :</b></label>
+            <br>
+            <br>
+            <input type="date" name="dob" id="">
+            <br>
+            <br>
+            <label for=""> <b>select any one course</b></label>
+            <br>
+            <br>
+            <select name="" id="">
+                <option value=""></option>
+                <option value="java">Java Fullstack</option>
+                <option value="python">Python Fullstack</option>
+                <option value="mern"> MERN stack</option>
+            </select>
+            <br>
+            <br>
+
+            <button> register</button>
+
+        </fieldset>
+
+    </form>
+</body>
+</html>
+
